@@ -2,7 +2,7 @@
 
 return [
 	'plugin' => [
-		'version' => '7.2',
+		'version' => '8.0',
 	],
 	'entities' => [
 		[
